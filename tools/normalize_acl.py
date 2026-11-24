@@ -300,6 +300,7 @@ if '7' in transformations:
         'packagers',
         'release',
         'reviewers',
+        'stable',
         'Users',
     )
     for section in acl.keys():
