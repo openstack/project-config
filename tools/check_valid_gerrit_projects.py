@@ -329,7 +329,7 @@ def main():
             print("Error: groups entry for project %s is not a list." % name)
 
     found_errors += check_zuul_main(args.zuul_main_file, projects)
-    if project_group_count['x'] > 582:
+    if project_group_count['x'] > 581:
         found_errors += 1
         print("Error: do not create new projects in the x/ namespace")
     if found_errors:
